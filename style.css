@@ -1595,23 +1595,63 @@ h1 {
 
 /* @media (max-width: 768px) {
 
-  .container {
-    max-width: 80%;
+
+ .container {
+    max-width: 90%;
+    margin: auto;
   }
 
-  
-  
+  .nav-conatiner {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    margin-top: 3rem;
+  }
+
+  .logo {
+
+    font-size: 20px;
+    font-weight: 300;
+
+  }
+
 
   .menus ul {
-    padding-left: 0;
-    gap: 18px;
+    display: flex;
+    gap: 7px;
+    padding-left: 1rem;
+
+  }
+
+
+  .menus ul li a {
+    font-size: 8px;
+
+  }
+
+  .btns button {
+    font-size: 10px;
+
   }
 
   .btns {
-    gap: 15px;
+    display: flex;
+    gap: 8px;
+
   }
 
- 
+
+
+  .btn {
+    width: 50px;
+    padding: 6px;
+  }
+
+  .Sign-in {
+
+    font-weight: bold;
+
+  }
   .hero-grid {
     grid-template-columns: 1fr;
    
@@ -1642,15 +1682,20 @@ h1 {
 
 
 
+
   .brands-img {
-    justify-content: center;
-    gap: 25px;
+    width: 100px;
+    gap: 15px;
   }
 
   .brands-img img {
-    width: 110px;
+    width: 60px;
+    height:auto;
   }
 
+  .icons{
+    display: none;
+  }
 
   .D-month {
     text-align: center;
@@ -1664,11 +1709,15 @@ h1 {
     justify-content: center;
   }
 
-  .signs-img {
-    left: 90%;
-    transform: translateX(-50%);
-  }
+  
 
+
+  .all-points{
+    display:none;
+  }
+  .left-img,.right-img{
+    display: none;
+  }
   .right-side {
     margin-top: 20px;
     display: flex;
@@ -1681,6 +1730,19 @@ h1 {
   }
 
  
+.right-img-1 img {
+  display: none;
+}
+
+.discount-card {
+display: none;
+}
+
+
+.points {
+display: none;
+}
+
   .new-arrivals p {
     width: 70%;
   }
@@ -1747,22 +1809,15 @@ h1 {
 
   
   .section-customer {
-    height: auto;
-    padding-bottom: 3rem;
+  display: none;
   }
 
-  .cards-customer {
-    grid-template-columns: 1fr;
-    justify-items: center;
-  }
+ 
 
-  .card-cus {
-    width: 55%;
-    height:100%;
-  }
+  
 
   .sing-footer {
-    margin: 1rem auto 0;
+    margin: 2rem auto 0;
   }
 
  
@@ -1776,11 +1831,16 @@ h1 {
     height: auto;
   }
 
+  .newsletter-section{
+    margin-top:2rem;
+  }
+
   
   .newsletter {
-    width: 90%;
-    height:4%;
+    width: 60%;
+    height:40%;
     padding-bottom: 1rem;
+  
   }
 
   .newsletter p {
@@ -1791,17 +1851,30 @@ h1 {
     gap: 10px;
     text-align: center;
   }
-
+.content{
+  display:none;
 }
+  .footer-menu-pro{
+    font-size:7px;
+    text-align: center;
+    padding-top:10px;
+  }
 
- */
+  .footer-span-pro{
+    font-size:10px;
+    
+  }
+
+} */
+
+
 
 
  
-
+ 
 @media (max-width: 480px) {
 
-  /* GENERAL */
+  
 
 
   .container {
@@ -1861,7 +1934,7 @@ h1 {
 
   }
 
-  /*  BRANDS  */
+
   .brands-img {
     width: 350px;
     gap: 15px;
@@ -1872,7 +1945,7 @@ h1 {
     height: auto;
   }
 
-  /*  DEALS SECTION */
+
   .D-month {
     grid-template-columns: 1fr;
     gap: 1rem;
@@ -1899,7 +1972,7 @@ h1 {
     transform: translateX(-50%);
   }
 
-  /* RIGHT SIDE IMAGES */
+
   .right-side {
     display: flex;
     text-align: center;
@@ -2013,7 +2086,7 @@ h1 {
     object-fit: cover;
   }
 
-  /*  NEW ARRIVALS */
+
   .new-arrivals p {
     width: 90%;
   }
@@ -2041,22 +2114,22 @@ h1 {
 
   .card {
 
-    width: 400px;
+    width: 300px;
 
   }
 
 
 
   .card img {
-    width: 90%;
-    height: 250px;
+    width: 85%;
+    height: 200px;
 
 
   }
 
 
   .content {
-    padding: 10px 40px;
+    padding:1rem 8rem 1rem .5rem ;
   }
 
 
@@ -2124,7 +2197,7 @@ h1 {
 
 
 
-  /* SLIDER SECTION */
+  
   .slider-section {
     width: 100%;
     height: auto;
@@ -2159,7 +2232,7 @@ h1 {
     display: none;
   }
 
-  /* ICONS SECTION */
+  
 
   .icon {
     display: flex;
@@ -2197,7 +2270,7 @@ h1 {
 
 
 
-  /*  INSTAGRAM */
+  
  
 
   .instagram-section {
@@ -2244,7 +2317,7 @@ h1 {
 
 
 
-  /*customer*/
+  
   .section-customer {
 
     height: 500px;
@@ -2262,14 +2335,13 @@ h1 {
 
   }
 
-  .card-cus {
-    background: #fff;
-    padding: 1.5rem 0 0 .1rem;
-    box-shadow: 0px 5px 20px rgba(0, 0, 0, 0.1);
-    display: flex;
-    gap: .1rem;
-
-  }
+.content{
+  width:200px;
+}
+.content p{
+  font-size:10px;
+  width:190px;
+}
 
   .c1-img1 img {
     width: 50px;
@@ -2277,24 +2349,14 @@ h1 {
     border-bottom: 10px solid #ccc;
   }
 
-  .c1-img2 img {
-    width: 130px;
-    height: 110px;
-    border-left: 15px solid #ccc;
-    border-bottom: 15px solid #ccc;
-
-
-
-
-  }
-
+  
   .card-customer {
     display: none;
   }
 
 
 
-  /*  NEWSLETTER */
+  
   .all-sides {
     flex-direction: column;
     text-align: center;
@@ -2312,10 +2374,18 @@ h1 {
   }
 
   .newsletter-box {
-    width: 100%;
+    width: 90%;
+    margin-top:5rem;
   }
 
-  /*  FOOTER */
+  .newsletter h2{
+font-size:18px;
+  }
+
+    .newsletter p{
+font-size:8px;
+width:300px;
+  }
 
   .footer {
     margin-top: 2rem;
@@ -2341,7 +2411,7 @@ h1 {
   }
 
 
-  footer-pro {
+  .footer-pro {
     margin-top: 2rem;
     border: 1px solid var(--paragraph-color);
     padding: 1.6rem;
@@ -2366,4 +2436,4 @@ h1 {
 
   }
 
-}
+} 
