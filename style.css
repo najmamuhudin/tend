@@ -488,7 +488,7 @@ body {
 
 
 .content {
-  padding: 10px 15px;
+  padding: 10px 40px;
 }
 
 .content-top {
@@ -1381,6 +1381,211 @@ h1 {
   display: flex;
   justify-content: space-between;
   margin: 18px;
+}
+
+
+
+/* ===============  RESPONSIVE DESKTOP 1025px  =============== */
+
+@media (max-width: 1025px) {
+
+  .container {
+    max-width: 85%;
+  }
+
+  /* NAVBAR */
+  .nav-conatiner {
+    gap: 1rem;
+  }
+
+  .menus ul {
+    gap: 18px;
+    padding-left: 4rem;
+  }
+
+  .btns {
+    gap: 20px;
+  }
+
+  /* HERO SECTION */
+  .hero-grid {
+    grid-template-columns: 1fr 1fr 1fr;
+    gap: 15px;
+  }
+
+  .hero-left img,
+  .hero-right img {
+    height: 420px;
+    object-fit: cover;
+  }
+
+  .center-top-bg {
+    height: 80px;
+  }
+
+  .center-top-img img {
+    height: 75px;
+  }
+
+  .hero-txt {
+    padding-top: 5rem;
+  }
+
+  .title {
+    font-size: 45px;
+  }
+
+  .sale {
+    font-size: 6rem;
+  }
+
+  .small {
+    font-size: 14px;
+  }
+
+  /* BRANDS */
+  .brands-img {
+    gap: 30px;
+  }
+
+  .brands-img img {
+    width: 120px;
+  }
+
+  /* DEALS SECTION */
+  .D-month {
+    grid-template-columns: 1fr 1fr;
+    gap: 3rem;
+    text-align: left;
+  }
+
+  .txt p {
+    width: 90%;
+  }
+
+  .right-side {
+    display: flex;
+    justify-content: center;
+  }
+
+  .right-img-1 img,
+  .right-img-2 img {
+    width: 230px;
+    height: auto;
+  }
+
+  .signs-img {
+    left: 50%;
+    transform: translateX(-50%);
+  }
+
+  /* NEW ARRIVALS */
+  .new-arrivals p {
+    width: 60%;
+  }
+
+  .products {
+    grid-template-columns: repeat(3, 1fr);
+    gap: 20px;
+  }
+
+  .card img {
+    height: 200px;
+  }
+
+  /* SLIDER SECTION */
+  .slider-section {
+    transform: scale(0.9);
+    margin: auto;
+  }
+
+  .bcg img {
+    width: 100%;
+  }
+
+  .content-box {
+    right: -580px;
+    padding-left: 7rem;
+  }
+
+  .piont1,
+  .piont2,
+  .piont3,
+  .piont4,
+  .piont5 {
+    transform: scale(.9);
+  }
+
+  /* ICON SECTION */
+  .icon {
+    gap: 1rem;
+  }
+
+  .icon-and-txt {
+    gap: 8px;
+  }
+
+  /* INSTAGRAM */
+  .instgram-images {
+    gap: 20px;
+    justify-content: center;
+  }
+
+  .img1 {
+    width: 180px;
+    height: 200px;
+  }
+
+  .img2 {
+    width: 140px;
+    height: 215px;
+  }
+
+  /* CUSTOMER SECTION */
+  .section-customer {
+    height: auto;
+    padding-bottom: 3rem;
+  }
+
+  .cards-customer {
+    grid-template-columns: 1fr 1fr;
+    justify-content: center;
+    gap: 1.5rem;
+  }
+
+  .card-cus {
+    width: 95%;
+  }
+
+  .sing-footer {
+    margin-left: 0;
+    text-align: center;
+  }
+
+  /* FOOTER */
+  .all-sides {
+    gap: 10px;
+  }
+
+  .left-img img,
+  .right-img img {
+    width: 200px;
+    height: 420px;
+  }
+
+  .newsletter {
+    width: 350px;
+    height: auto;
+  }
+
+  .newsletter p {
+    width: 100%;
+  }
+
+  .sub-footer-pro {
+    gap: 10px;
+  }
+
 }
 
 
