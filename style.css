@@ -1382,12 +1382,7 @@ body {
   justify-content: center;
 }
 
-.txt p{
-  width:50%;
-  text-align: center;
-  font-size:10px;
- margin-left:2rem;
-}
+
   .time-container {
     justify-content: center;
   }
@@ -1639,13 +1634,10 @@ display: none;
   }
 
   .txt h2 {
-    font-size: 1.4rem;
+    font-size: 1rem;
   }
 
-  .txt p {
-    width: 100%;
-    font-size: .8rem;
-  }
+ 
 
   .time-container {
     justify-content: center;
@@ -1772,9 +1764,9 @@ display: none;
   }
 
 
-  .new-arrivals p {
-    width: 85%;
-  }
+ .left-side{
+  width:400px;
+ }
   .responsive-btn{
    
     justify-content: center;
