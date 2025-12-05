@@ -1363,7 +1363,7 @@ body {
   }
 
   .brands-img img {
-    width: 100px;
+    width: 50px;
     height:auto;
   }
 
@@ -1375,7 +1375,7 @@ body {
     text-align: center;
   }
 .left-side{
-  width:690px;
+  width:400px;
   padding-bottom:3rem;
 }
 .responsive-btn{
